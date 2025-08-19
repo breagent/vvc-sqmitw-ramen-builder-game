@@ -1,0 +1,420 @@
+{
+  "metadata": {
+    "tone": "playful-educational",
+    "voice": "second-person",
+    "target_audience": "Ramen enthusiasts, food lovers, Japanese culture fans, and creative gamers",
+    "key_messages": [
+      "Master the art of ramen while unleashing your creativity",
+      "Learn authentic ramen culture through interactive play",
+      "Build wild combinations that break all the rules",
+      "Join a community of ramen creators"
+    ],
+    "style_notes": "Blend authentic ramen terminology with playful gaming language. Use power words that trigger curiosity and creativity. Avoid corporate jargon - keep it fun and accessible."
+  },
+  "headlines": {
+    "main": "Craft Your Ultimate Ramen Bowl",
+    "sub": "From traditional tonkotsu to wild matcha experiments — build, share, and compete",
+    "section_heads": {
+      "education": "Master the Ancient Art",
+      "builder": "Your Ramen, Your Rules",
+      "gallery": "Hall of Noodle Fame",
+      "leaderboard": "Ramen Royalty",
+      "history": "1,000 Years of Slurping",
+      "regional": "Journey Through Japan's Ramen Map",
+      "techniques": "Secrets of the Masters",
+      "ingredients": "Know Your Noodles"
+    }
+  },
+  "ctas": {
+    "primary": "Start Building",
+    "secondary": "Explore Creations",
+    "contextual": {
+      "builder_start": "Choose Your Broth",
+      "builder_complete": "Name Your Creation",
+      "share": "Share Your Bowl",
+      "vote": "Cast Your Vote",
+      "learn_more": "Discover More",
+      "try_again": "Build Another",
+      "view_gallery": "Browse Gallery",
+      "see_winners": "View Top Bowls",
+      "unlock_ingredient": "Unlock This",
+      "level_up": "Level Up"
+    }
+  },
+  "marketing_copy": {
+    "value_proposition": "Where ancient ramen tradition meets unbridled creativity. Learn the authentic art, then break all the rules.",
+    "benefits": [
+      "Master authentic ramen knowledge from Hokkaido to Kyushu",
+      "Experiment with 100+ ingredient combinations",
+      "Share your wildest creations with fellow noodle nerds",
+      "Compete for the title of Ultimate Ramen Architect",
+      "Unlock rare ingredients as you level up"
+    ],
+    "features": [
+      "Interactive ramen builder with visual feedback",
+      "Deep-dive educational content on regional styles",
+      "Community gallery with voting system",
+      "Achievement system and leaderboards",
+      "Shareable links for every creation"
+    ],
+    "testimonials": [
+      "Finally, a place where my coffee-broth dreams can come true! — RamenRebel",
+      "I learned more about ramen here than in my trip to Tokyo. Plus, ice cream toppings! — NoodleNinja",
+      "The perfect blend of education and pure chaos. My matcha-miso creation is trending! — BowlBoss"
+    ]
+  },
+  "ui_content": {
+    "buttons": {
+      "start_building": "Start Building",
+      "select_broth": "Choose Broth",
+      "add_noodles": "Pick Noodles",
+      "add_toppings": "Add Toppings",
+      "finish_bowl": "Complete Bowl",
+      "save_creation": "Save Creation",
+      "share": "Share",
+      "vote_up": "Yum!",
+      "vote_down": "Nah",
+      "learn": "Learn",
+      "next": "Next",
+      "back": "Back",
+      "reset": "Start Over",
+      "random": "Surprise Me!",
+      "filter": "Filter",
+      "sort": "Sort By"
+    },
+    "labels": {
+      "broth_selection": "Choose Your Base",
+      "noodle_type": "Select Noodles",
+      "toppings": "Load It Up",
+      "bowl_name": "Name Your Masterpiece",
+      "creator_name": "Your Chef Name",
+      "description": "Describe Your Creation",
+      "ingredients_used": "Ingredients",
+      "votes": "Votes",
+      "trending": "Trending Now",
+      "new": "Fresh Bowls",
+      "top_rated": "Hall of Fame",
+      "your_creations": "Your Bowls",
+      "points": "Points",
+      "level": "Level",
+      "achievements": "Achievements"
+    },
+    "placeholders": {
+      "bowl_name": "e.g., Midnight Miso Madness",
+      "creator_name": "e.g., RamenMaster3000",
+      "description": "What inspired this combination?",
+      "search": "Search creations..."
+    },
+    "error_messages": {
+      "no_broth": "Every bowl needs a base! Pick your broth first.",
+      "no_noodles": "Can't have ramen without noodles!",
+      "name_required": "Give your creation a name!",
+      "save_failed": "Oops! Couldn't save your bowl. Try again?",
+      "vote_failed": "Vote didn't register. Give it another shot!",
+      "load_failed": "Having trouble loading. Refresh to try again.",
+      "invalid_combination": "That's too wild even for us! Try a different combo."
+    },
+    "success_messages": {
+      "bowl_saved": "Bowl saved! Time to show it off!",
+      "vote_counted": "Vote recorded! Thanks for participating!",
+      "shared": "Link copied! Share your creation with the world!",
+      "achievement_unlocked": "Achievement Unlocked!",
+      "level_up": "Level Up! New ingredients unlocked!",
+      "creation_trending": "Your bowl is trending! 🔥"
+    },
+    "tooltips": {
+      "tonkotsu": "Rich, creamy pork bone broth - the Hakata classic",
+      "shoyu": "Clear soy sauce base - Tokyo's signature style",
+      "miso": "Hearty fermented soybean paste - Sapporo's pride",
+      "shio": "Light salt-based broth - delicate and clean",
+      "matcha": "Experimental green tea base - for the adventurous",
+      "coffee": "Bold coffee-infused broth - wake up your taste buds",
+      "dessert": "Sweet dessert-style base - break all the rules",
+      "chashu": "Melt-in-your-mouth braised pork belly",
+      "ajitama": "Perfectly marinated soft-boiled egg",
+      "nori": "Crispy seaweed sheets",
+      "menma": "Fermented bamboo shoots",
+      "ice_cream": "Yes, really. Live your truth."
+    }
+  },
+  "educational_content": {
+    "intro": {
+      "title": "Welcome to Ramen University",
+      "body": "Ready to become a ramen scholar? Dive into 1,000 years of noodle evolution, from Chinese lamian to Japan's national obsession. Master the four pillars of ramen — broth, noodles, tare, and toppings — then throw tradition out the window and create something wild."
+    },
+    "history": {
+      "title": "The Epic Journey of Ramen",
+      "sections": [
+        {
+          "period": "1859: The Beginning",
+          "content": "When Japan opened its ports, Chinese immigrants brought lamian. Little did anyone know this would spark a culinary revolution."
+        },
+        {
+          "period": "1910: The First Shop",
+          "content": "Rairaiken in Tokyo's Asakusa district serves Japan's first official bowl of ramen. The obsession begins."
+        },
+        {
+          "period": "1958: Instant Innovation",
+          "content": "Momofuku Ando invents instant ramen, changing dorm rooms and late-night snacks forever."
+        },
+        {
+          "period": "Today: Global Phenomenon",
+          "content": "From Michelin-starred shops to wild fusion experiments, ramen has conquered the world."
+        }
+      ]
+    },
+    "regional_styles": {
+      "title": "Japan's Ramen Map",
+      "regions": [
+        {
+          "name": "Hokkaido - Miso Territory",
+          "description": "Cold winters demand hearty bowls. Sapporo's miso ramen with corn and butter warms the soul."
+        },
+        {
+          "name": "Tokyo - Shoyu Central",
+          "description": "Clear, elegant, refined. Tokyo's shoyu ramen reflects the capital's sophisticated palate."
+        },
+        {
+          "name": "Hakata - Tonkotsu Kingdom",
+          "description": "Fukuoka's creamy tonkotsu reigns supreme. Order your noodles 'barikata' (extra firm) like a local."
+        },
+        {
+          "name": "Kitakata - Noodle Paradise",
+          "description": "Thick, chewy, hand-cut noodles swimming in light soy broth. Simplicity perfected."
+        }
+      ]
+    },
+    "techniques": {
+      "title": "Master Techniques",
+      "skills": [
+        {
+          "name": "The 24-Hour Boil",
+          "description": "True tonkotsu requires patience. Pork bones simmer for a full day, releasing creamy collagen magic."
+        },
+        {
+          "name": "Tare Alchemy",
+          "description": "The secret sauce that seasons your broth. Each shop guards their tare recipe like treasure."
+        },
+        {
+          "name": "Noodle Science",
+          "description": "Alkaline water creates that perfect chew. Too much and they're bitter, too little and they're mushy."
+        },
+        {
+          "name": "The Ajitama Method",
+          "description": "6 minutes 30 seconds for the perfect soft-boiled egg. Then marinate in soy, mirin, and sake."
+        }
+      ]
+    },
+    "terminology": {
+      "title": "Speak Like a Ramen Pro",
+      "terms": [
+        {
+          "term": "Kaedama",
+          "definition": "Extra noodle refill. Pro move: order before you finish your first serving."
+        },
+        {
+          "term": "Kotteri",
+          "definition": "Rich, thick, heavy broth. When you want maximum flavor impact."
+        },
+        {
+          "term": "Assari",
+          "definition": "Light, clear broth. For when you want taste without the food coma."
+        },
+        {
+          "term": "Katasa",
+          "definition": "Noodle firmness level. Order 'barikata' to impress the chef."
+        }
+      ]
+    }
+  },
+  "ingredient_descriptions": {
+    "broths": {
+      "traditional": {
+        "tonkotsu": "The heavyweight champion — 24-hour boiled pork bones create this creamy, soul-warming elixir",
+        "shoyu": "Soy sauce elegance — clear, umami-rich, and surprisingly complex",
+        "miso": "Fermented soybean paste power — nutty, hearty, and perfectly balanced",
+        "shio": "Salt-based simplicity — lets every other ingredient shine"
+      },
+      "creative": {
+        "matcha": "Green tea meets ramen — earthy, bold, and Instagram-worthy",
+        "coffee": "Morning brew in a bowl — for when you need caffeine with your carbs",
+        "curry": "Spiced fusion madness — Japanese curry meets ramen tradition",
+        "tomato": "Italian-Japanese fusion — like marinara's cool cousin",
+        "coconut": "Tropical twist — creamy Thai vibes in ramen form",
+        "chocolate": "Dessert ramen — because why not?",
+        "cheese": "Mac and cheese's sophisticated sibling"
+      }
+    },
+    "noodles": {
+      "traditional": {
+        "thin_straight": "Tokyo-style classics — quick cooking, delicate texture",
+        "medium_wavy": "All-purpose champions — holds broth like a boss",
+        "thick_chewy": "Kitakata legends — substantial bite, maximum satisfaction",
+        "extra_thin": "Hakata favorites — perfect for firm 'barikata' lovers"
+      },
+      "creative": {
+        "udon_thick": "Breaking boundaries with fat, bouncy noodles",
+        "glass_noodles": "Transparent rebellion — light and slippery",
+        "zucchini_spirals": "Veggie power — when you're feeling healthy",
+        "rainbow": "Unicorn-approved multicolor mayhem"
+      }
+    },
+    "toppings": {
+      "traditional": {
+        "chashu": "Melt-in-your-mouth pork belly — blow-torched to perfection",
+        "ajitama": "The golden egg — soft-boiled and marinated in umami heaven",
+        "nori": "Crispy seaweed sheets — adds ocean essence",
+        "menma": "Fermented bamboo — crunchy, tangy, essential",
+        "negi": "Fresh green onions — the finishing touch",
+        "corn": "Hokkaido's sweet addition",
+        "butter": "Sapporo-style richness"
+      },
+      "creative": {
+        "avocado": "Millennial approved — creamy green goodness",
+        "kimchi": "Korean kick — fermented fire",
+        "bacon": "Because everything's better with bacon",
+        "poached_egg": "Runny yolk luxury",
+        "fried_chicken": "Nashville hot meets Tokyo cool",
+        "ice_cream": "Sweet rebellion — vanilla, matcha, or go wild",
+        "marshmallows": "Fluffy clouds of confusion",
+        "gummy_bears": "Chewy chaos agents",
+        "sriracha": "Rooster sauce revolution",
+        "truffle_oil": "Fancy fungi fragrance"
+      }
+    }
+  },
+  "gamification_text": {
+    "achievements": {
+      "first_bowl": {
+        "title": "First Timer",
+        "description": "Created your first bowl!"
+      },
+      "traditionalist": {
+        "title": "Purist",
+        "description": "Built a perfectly traditional bowl"
+      },
+      "rebel": {
+        "title": "Rule Breaker",
+        "description": "Combined ice cream with tonkotsu. Respect."
+      },
+      "viral": {
+        "title": "Trending Chef",
+        "description": "Your creation hit 100 upvotes!"
+      },
+      "experimenter": {
+        "title": "Mad Scientist",
+        "description": "Tried 10 different unusual combinations"
+      },
+      "collector": {
+        "title": "Ingredient Hunter",
+        "description": "Unlocked all available toppings"
+      },
+      "social": {
+        "title": "Community Hero",
+        "description": "Voted on 50 creations"
+      },
+      "master": {
+        "title": "Ramen Sensei",
+        "description": "Reached Level 10"
+      }
+    },
+    "level_messages": [
+      "Level 1: Noodle Newbie — Welcome to the dojo!",
+      "Level 2: Broth Beginner — You're getting the hang of it!",
+      "Level 3: Topping Tinkerer — Experimentation unlocked!",
+      "Level 4: Flavor Explorer — New ingredients available!",
+      "Level 5: Bowl Artist — Your creations are gaining attention!",
+      "Level 6: Ramen Researcher — Deep knowledge achieved!",
+      "Level 7: Fusion Master — Breaking boundaries beautifully!",
+      "Level 8: Community Legend — Your bowls inspire others!",
+      "Level 9: Innovation Chef — Rare ingredients unlocked!",
+      "Level 10: Ramen Royalty — You've mastered the art!"
+    ],
+    "encouragement": [
+      "That combination is wild! The community needs to see this.",
+      "Interesting choice! Will it be genius or chaos?",
+      "You're really pushing boundaries here!",
+      "This could be the next big trend!",
+      "Bold move with that topping choice!",
+      "Your creativity knows no limits!",
+      "The ramen gods are watching... and intrigued!",
+      "This is either brilliant or bonkers. Let's find out!"
+    ]
+  },
+  "social_sharing": {
+    "templates": [
+      "I just created [BOWL_NAME] on Ramen Builder! Can you top this wild combination?",
+      "My [BOWL_NAME] is trending! Think you can build something better?",
+      "Just unlocked [ACHIEVEMENT] on Ramen Builder! My noodle game is strong.",
+      "Breaking all ramen rules with my latest creation: [BOWL_NAME]",
+      "Level [LEVEL] Ramen Master here! Check out my latest bowl."
+    ],
+    "meta_descriptions": {
+      "home": "Build your ultimate ramen bowl! Learn authentic Japanese ramen culture, create wild combinations, and compete with fellow noodle enthusiasts.",
+      "builder": "Interactive ramen builder - Choose from traditional broths to experimental bases, classic toppings to bizarre additions. Create your masterpiece!",
+      "gallery": "Browse community ramen creations - Vote for your favorites, get inspired, and see what happens when creativity meets noodles.",
+      "education": "Learn everything about ramen - History, regional styles, techniques, and terminology. Become a true ramen scholar."
+    }
+  },
+  "onboarding": {
+    "welcome": {
+      "title": "Welcome, Future Ramen Legend!",
+      "message": "Ready to master the art of ramen while breaking every rule in the book? Let's start with the basics, then let your creativity run wild!",
+      "first_step": "Begin with our quick tutorial, or jump straight into building!"
+    },
+    "tutorial_steps": [
+      {
+        "step": 1,
+        "title": "Choose Your Base",
+        "content": "Every legendary bowl starts with the perfect broth. Traditional or experimental — you decide!"
+      },
+      {
+        "step": 2,
+        "title": "Pick Your Noodles",
+        "content": "Thin and delicate? Thick and chewy? The noodles make the bowl!"
+      },
+      {
+        "step": 3,
+        "title": "Load It Up",
+        "content": "Classic chashu or wild ice cream? Mix and match toppings to create your signature style!"
+      },
+      {
+        "step": 4,
+        "title": "Name & Share",
+        "content": "Give your creation a memorable name and share it with the community!"
+      },
+      {
+        "step": 5,
+        "title": "Vote & Compete",
+        "content": "Rate other creations and climb the leaderboard. May the best bowl win!"
+      }
+    ]
+  },
+  "footer_content": {
+    "tagline": "Slurp Responsibly",
+    "links": {
+      "about": "About",
+      "how_it_works": "How It Works",
+      "leaderboard": "Leaderboard",
+      "contact": "Contact"
+    },
+    "disclaimer": "Ramen Builder is for entertainment and education. We're not responsible for any actual attempts to put ice cream in real ramen. But if you do, send pics.",
+    "copyright": "© 2025 Ramen Builder Game. Built with love and MSG."
+  },
+  "empty_states": {
+    "no_creations": "No bowls yet! Be the first to create something amazing.",
+    "no_votes": "This creation is fresh out of the kitchen! Be the first to vote.",
+    "no_search_results": "No bowls match your search. Try different keywords or create what you're looking for!",
+    "loading": "Boiling the noodles...",
+    "error": "Something went wrong in the kitchen. Let's try that again!"
+  },
+  "notifications": {
+    "ingredient_unlocked": "New ingredient unlocked: [INGREDIENT]! Time to experiment!",
+    "achievement_earned": "Achievement unlocked: [ACHIEVEMENT]!",
+    "level_up": "Level up! You're now a Level [LEVEL] Ramen Chef!",
+    "trending": "Your [BOWL_NAME] is trending! It's getting lots of votes!",
+    "daily_challenge": "Today's challenge: Create a bowl with [INGREDIENT]!",
+    "new_visitor": "Someone just viewed your [BOWL_NAME]!",
+    "vote_milestone": "Your creation just hit [NUMBER] votes!"
+  }
+}

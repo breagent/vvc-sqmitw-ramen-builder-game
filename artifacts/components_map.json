@@ -1,0 +1,1107 @@
+{
+  "project_info": {
+    "name": "Ramen Builder Game",
+    "type": "interactive_game",
+    "framework": "nextjs",
+    "version": "15.4.7",
+    "styling": "tailwind",
+    "features": [
+      "interactive_builder",
+      "social_gallery",
+      "voting_system",
+      "gamification",
+      "educational_content",
+      "share_functionality",
+      "leaderboard",
+      "achievements"
+    ]
+  },
+  "design_tokens": {
+    "colors": {
+      "primary": "#E63946",
+      "secondary": "#F4A261",
+      "accent": "#2A9D8F",
+      "semantic": {
+        "success": "#43AA8B",
+        "warning": "#F9C74F",
+        "error": "#E63946",
+        "info": "#277DA1"
+      },
+      "surfaces": {
+        "background": "#FAF9F7",
+        "backgroundAlt": "#FFF8F3",
+        "surface": "#FFFFFF"
+      },
+      "broths": {
+        "tonkotsu": "#F5E6D3",
+        "shoyu": "#8B4513",
+        "miso": "#D2691E",
+        "shio": "#F0E5D8",
+        "matcha": "#7CB342",
+        "coffee": "#3E2723",
+        "dessert": "#FFB6C1"
+      }
+    },
+    "typography": {
+      "fonts": {
+        "heading": "'Bebas Neue', 'Oswald', sans-serif",
+        "body": "'Inter', 'Noto Sans', sans-serif",
+        "japanese": "'Noto Sans JP', sans-serif",
+        "playful": "'Fredoka', 'Rubik', sans-serif"
+      },
+      "sizes": {
+        "xs": "0.75rem",
+        "sm": "0.875rem",
+        "base": "1rem",
+        "lg": "1.125rem",
+        "xl": "1.25rem",
+        "2xl": "1.5rem",
+        "3xl": "1.875rem",
+        "4xl": "2.25rem",
+        "5xl": "3rem",
+        "6xl": "3.75rem"
+      }
+    },
+    "spacing": {
+      "unit": "0.25rem",
+      "xs": "0.5rem",
+      "sm": "0.75rem",
+      "md": "1rem",
+      "lg": "1.5rem",
+      "xl": "2rem",
+      "2xl": "3rem",
+      "3xl": "4rem"
+    },
+    "breakpoints": {
+      "mobile": "640px",
+      "tablet": "768px",
+      "desktop": "1024px",
+      "wide": "1280px"
+    }
+  },
+  "components": {
+    "atoms": [
+      {
+        "name": "Button",
+        "path": "components/ui/Button.tsx",
+        "type": "client",
+        "description": "Reusable button component with multiple variants",
+        "props": [
+          {
+            "name": "variant",
+            "type": "'primary' | 'secondary' | 'ghost' | 'gameAction'",
+            "required": false,
+            "default": "primary"
+          },
+          {
+            "name": "size",
+            "type": "'sm' | 'md' | 'lg'",
+            "required": false,
+            "default": "md"
+          },
+          {
+            "name": "onClick",
+            "type": "() => void",
+            "required": false
+          },
+          {
+            "name": "children",
+            "type": "React.ReactNode",
+            "required": true
+          },
+          {
+            "name": "disabled",
+            "type": "boolean",
+            "required": false
+          },
+          {
+            "name": "className",
+            "type": "string",
+            "required": false
+          }
+        ],
+        "styling": {
+          "base": "font-semibold transition-all duration-200 flex items-center justify-center",
+          "variants": {
+            "primary": "bg-primary text-white hover:bg-primary-dark shadow-lg",
+            "secondary": "border-2 border-primary text-primary hover:bg-primary/10",
+            "ghost": "text-gray-600 hover:bg-gray-100",
+            "gameAction": "bg-gradient-to-r from-secondary to-orange-500 text-white shadow-xl hover:scale-105"
+          }
+        },
+        "accessibility": {
+          "role": "button",
+          "aria_label": "dynamic based on content"
+        }
+      },
+      {
+        "name": "Icon",
+        "path": "components/ui/Icon.tsx",
+        "type": "client",
+        "description": "Icon wrapper for Lucide React icons",
+        "props": [
+          {
+            "name": "name",
+            "type": "string",
+            "required": true
+          },
+          {
+            "name": "size",
+            "type": "number",
+            "required": false,
+            "default": 24
+          },
+          {
+            "name": "color",
+            "type": "string",
+            "required": false
+          },
+          {
+            "name": "className",
+            "type": "string",
+            "required": false
+          }
+        ]
+      },
+      {
+        "name": "Badge",
+        "path": "components/ui/Badge.tsx",
+        "type": "server",
+        "description": "Badge for achievements, levels, and ratings",
+        "props": [
+          {
+            "name": "type",
+            "type": "'achievement' | 'rank' | 'points'",
+            "required": true
+          },
+          {
+            "name": "children",
+            "type": "React.ReactNode",
+            "required": true
+          },
+          {
+            "name": "className",
+            "type": "string",
+            "required": false
+          }
+        ]
+      },
+      {
+        "name": "Input",
+        "path": "components/ui/Input.tsx",
+        "type": "client",
+        "description": "Form input component",
+        "props": [
+          {
+            "name": "type",
+            "type": "string",
+            "required": false,
+            "default": "text"
+          },
+          {
+            "name": "placeholder",
+            "type": "string",
+            "required": false
+          },
+          {
+            "name": "value",
+            "type": "string",
+            "required": false
+          },
+          {
+            "name": "onChange",
+            "type": "(e: React.ChangeEvent<HTMLInputElement>) => void",
+            "required": false
+          },
+          {
+            "name": "error",
+            "type": "string",
+            "required": false
+          }
+        ]
+      },
+      {
+        "name": "Tooltip",
+        "path": "components/ui/Tooltip.tsx",
+        "type": "client",
+        "description": "Hover tooltip for ingredient descriptions",
+        "props": [
+          {
+            "name": "content",
+            "type": "string",
+            "required": true
+          },
+          {
+            "name": "children",
+            "type": "React.ReactNode",
+            "required": true
+          },
+          {
+            "name": "position",
+            "type": "'top' | 'bottom' | 'left' | 'right'",
+            "required": false,
+            "default": "top"
+          }
+        ]
+      },
+      {
+        "name": "Loader",
+        "path": "components/ui/Loader.tsx",
+        "type": "server",
+        "description": "Loading spinner with noodle animation",
+        "props": [
+          {
+            "name": "size",
+            "type": "'sm' | 'md' | 'lg'",
+            "required": false,
+            "default": "md"
+          },
+          {
+            "name": "message",
+            "type": "string",
+            "required": false
+          }
+        ]
+      }
+    ],
+    "molecules": [
+      {
+        "name": "IngredientTile",
+        "path": "components/builder/IngredientTile.tsx",
+        "type": "client",
+        "description": "Clickable tile for ingredient selection",
+        "components_used": ["Icon", "Tooltip"],
+        "props": [
+          {
+            "name": "ingredient",
+            "type": "Ingredient",
+            "required": true
+          },
+          {
+            "name": "selected",
+            "type": "boolean",
+            "required": false
+          },
+          {
+            "name": "onSelect",
+            "type": "(ingredient: Ingredient) => void",
+            "required": true
+          },
+          {
+            "name": "locked",
+            "type": "boolean",
+            "required": false
+          },
+          {
+            "name": "unlockLevel",
+            "type": "number",
+            "required": false
+          }
+        ],
+        "state": {
+          "hovered": {
+            "type": "boolean",
+            "description": "Hover state for tooltip display"
+          }
+        }
+      },
+      {
+        "name": "VoteButtons",
+        "path": "components/gallery/VoteButtons.tsx",
+        "type": "client",
+        "description": "Upvote/downvote button pair",
+        "components_used": ["Button", "Icon"],
+        "props": [
+          {
+            "name": "upvotes",
+            "type": "number",
+            "required": true
+          },
+          {
+            "name": "downvotes",
+            "type": "number",
+            "required": true
+          },
+          {
+            "name": "userVote",
+            "type": "'up' | 'down' | null",
+            "required": false
+          },
+          {
+            "name": "onVote",
+            "type": "(type: 'up' | 'down') => void",
+            "required": true
+          }
+        ]
+      },
+      {
+        "name": "ShareModal",
+        "path": "components/gallery/ShareModal.tsx",
+        "type": "client",
+        "description": "Modal for sharing bowl creations",
+        "components_used": ["Button", "Icon", "Input"],
+        "props": [
+          {
+            "name": "isOpen",
+            "type": "boolean",
+            "required": true
+          },
+          {
+            "name": "onClose",
+            "type": "() => void",
+            "required": true
+          },
+          {
+            "name": "shareUrl",
+            "type": "string",
+            "required": true
+          },
+          {
+            "name": "bowlName",
+            "type": "string",
+            "required": true
+          }
+        ],
+        "state": {
+          "copied": {
+            "type": "boolean",
+            "description": "Whether URL has been copied to clipboard"
+          }
+        }
+      },
+      {
+        "name": "AchievementNotification",
+        "path": "components/gamification/AchievementNotification.tsx",
+        "type": "client",
+        "description": "Pop-up notification for unlocked achievements",
+        "components_used": ["Badge", "Icon"],
+        "props": [
+          {
+            "name": "achievement",
+            "type": "Achievement",
+            "required": true
+          },
+          {
+            "name": "isVisible",
+            "type": "boolean",
+            "required": true
+          },
+          {
+            "name": "onDismiss",
+            "type": "() => void",
+            "required": true
+          }
+        ]
+      },
+      {
+        "name": "LevelProgressBar",
+        "path": "components/gamification/LevelProgressBar.tsx",
+        "type": "client",
+        "description": "Visual progress bar for level progression",
+        "components_used": ["Badge"],
+        "props": [
+          {
+            "name": "currentLevel",
+            "type": "number",
+            "required": true
+          },
+          {
+            "name": "currentXP",
+            "type": "number",
+            "required": true
+          },
+          {
+            "name": "requiredXP",
+            "type": "number",
+            "required": true
+          }
+        ]
+      },
+      {
+        "name": "SearchBar",
+        "path": "components/gallery/SearchBar.tsx",
+        "type": "client",
+        "description": "Search input with filters",
+        "components_used": ["Input", "Button", "Icon"],
+        "props": [
+          {
+            "name": "onSearch",
+            "type": "(query: string) => void",
+            "required": true
+          },
+          {
+            "name": "onFilter",
+            "type": "(filter: FilterOptions) => void",
+            "required": true
+          },
+          {
+            "name": "placeholder",
+            "type": "string",
+            "required": false
+          }
+        ]
+      }
+    ],
+    "organisms": [
+      {
+        "name": "Header",
+        "path": "components/layout/Header.tsx",
+        "type": "client",
+        "description": "Main navigation header with user stats",
+        "components_used": ["Button", "Icon", "Badge", "LevelProgressBar"],
+        "props": [
+          {
+            "name": "user",
+            "type": "User | null",
+            "required": false
+          }
+        ],
+        "state": {
+          "mobileMenuOpen": {
+            "type": "boolean",
+            "description": "Mobile menu toggle state"
+          }
+        },
+        "responsive": {
+          "mobile": "hamburger menu",
+          "tablet": "condensed nav",
+          "desktop": "full nav with stats"
+        }
+      },
+      {
+        "name": "RamenBuilder",
+        "path": "components/builder/RamenBuilder.tsx",
+        "type": "client",
+        "description": "Main ramen building interface",
+        "components_used": ["IngredientTile", "Button", "BowlVisualization", "BuilderControls"],
+        "props": [
+          {
+            "name": "ingredients",
+            "type": "IngredientData",
+            "required": true
+          },
+          {
+            "name": "userLevel",
+            "type": "number",
+            "required": false,
+            "default": 1
+          }
+        ],
+        "state": {
+          "currentBowl": {
+            "type": "RamenBowl",
+            "description": "Current bowl being built"
+          },
+          "activeCategory": {
+            "type": "string",
+            "description": "Active ingredient category"
+          }
+        },
+        "interactions": [
+          "selectIngredient",
+          "removeIngredient",
+          "clearBowl",
+          "saveBowl",
+          "randomizeBowl"
+        ]
+      },
+      {
+        "name": "BowlVisualization",
+        "path": "components/builder/BowlVisualization.tsx",
+        "type": "client",
+        "description": "Visual representation of ramen bowl",
+        "components_used": ["Icon"],
+        "props": [
+          {
+            "name": "bowl",
+            "type": "RamenBowl",
+            "required": true
+          },
+          {
+            "name": "isAnimating",
+            "type": "boolean",
+            "required": false
+          }
+        ],
+        "state": {
+          "steamAnimation": {
+            "type": "boolean",
+            "description": "Steam effect animation state"
+          }
+        }
+      },
+      {
+        "name": "BuilderControls",
+        "path": "components/builder/BuilderControls.tsx",
+        "type": "client",
+        "description": "Control panel for builder actions",
+        "components_used": ["Button", "Input", "Icon"],
+        "props": [
+          {
+            "name": "bowl",
+            "type": "RamenBowl",
+            "required": true
+          },
+          {
+            "name": "onSave",
+            "type": "(name: string, description: string) => void",
+            "required": true
+          },
+          {
+            "name": "onClear",
+            "type": "() => void",
+            "required": true
+          },
+          {
+            "name": "onRandomize",
+            "type": "() => void",
+            "required": true
+          }
+        ],
+        "state": {
+          "bowlName": {
+            "type": "string",
+            "description": "User-entered bowl name"
+          },
+          "description": {
+            "type": "string",
+            "description": "User-entered bowl description"
+          }
+        }
+      },
+      {
+        "name": "GalleryGrid",
+        "path": "components/gallery/GalleryGrid.tsx",
+        "type": "server",
+        "description": "Masonry grid of ramen creations",
+        "components_used": ["BowlCard", "Loader", "SearchBar"],
+        "props": [
+          {
+            "name": "initialBowls",
+            "type": "RamenBowl[]",
+            "required": false
+          },
+          {
+            "name": "sortBy",
+            "type": "'trending' | 'new' | 'top'",
+            "required": false,
+            "default": "trending"
+          }
+        ],
+        "interactions": ["infiniteScroll", "search", "filter", "sort"]
+      },
+      {
+        "name": "BowlCard",
+        "path": "components/gallery/BowlCard.tsx",
+        "type": "client",
+        "description": "Individual bowl display card",
+        "components_used": ["VoteButtons", "Badge", "Icon", "Button"],
+        "props": [
+          {
+            "name": "bowl",
+            "type": "RamenBowl",
+            "required": true
+          },
+          {
+            "name": "onShare",
+            "type": "() => void",
+            "required": true
+          },
+          {
+            "name": "onVote",
+            "type": "(type: 'up' | 'down') => void",
+            "required": true
+          }
+        ],
+        "state": {
+          "expanded": {
+            "type": "boolean",
+            "description": "Show full details"
+          }
+        }
+      },
+      {
+        "name": "Leaderboard",
+        "path": "components/gamification/Leaderboard.tsx",
+        "type": "server",
+        "description": "Top creators and bowls leaderboard",
+        "components_used": ["Badge", "BowlCard"],
+        "props": [
+          {
+            "name": "timeRange",
+            "type": "'daily' | 'weekly' | 'allTime'",
+            "required": false,
+            "default": "weekly"
+          }
+        ],
+        "data_requirements": ["topCreators", "topBowls"]
+      },
+      {
+        "name": "EducationSection",
+        "path": "components/education/EducationSection.tsx",
+        "type": "server",
+        "description": "Educational content about ramen",
+        "components_used": ["EducationCard", "Button"],
+        "props": [
+          {
+            "name": "section",
+            "type": "'history' | 'regional' | 'techniques' | 'terminology'",
+            "required": true
+          }
+        ],
+        "content_mapping": {
+          "content": "content.educational_content"
+        }
+      },
+      {
+        "name": "EducationCard",
+        "path": "components/education/EducationCard.tsx",
+        "type": "server",
+        "description": "Individual education content card",
+        "components_used": ["Icon"],
+        "props": [
+          {
+            "name": "title",
+            "type": "string",
+            "required": true
+          },
+          {
+            "name": "content",
+            "type": "string | React.ReactNode",
+            "required": true
+          },
+          {
+            "name": "image",
+            "type": "string",
+            "required": false
+          },
+          {
+            "name": "variant",
+            "type": "'compact' | 'expanded'",
+            "required": false
+          }
+        ]
+      },
+      {
+        "name": "OnboardingTutorial",
+        "path": "components/onboarding/OnboardingTutorial.tsx",
+        "type": "client",
+        "description": "Step-by-step tutorial for new users",
+        "components_used": ["Button", "Icon"],
+        "props": [
+          {
+            "name": "onComplete",
+            "type": "() => void",
+            "required": true
+          },
+          {
+            "name": "onSkip",
+            "type": "() => void",
+            "required": true
+          }
+        ],
+        "state": {
+          "currentStep": {
+            "type": "number",
+            "description": "Current tutorial step"
+          }
+        }
+      },
+      {
+        "name": "Footer",
+        "path": "components/layout/Footer.tsx",
+        "type": "server",
+        "description": "Site footer with links and info",
+        "components_used": ["Icon"],
+        "props": [],
+        "content_mapping": {
+          "tagline": "content.footer_content.tagline",
+          "links": "content.footer_content.links"
+        }
+      }
+    ],
+    "templates": [
+      {
+        "name": "HomePageTemplate",
+        "path": "components/templates/HomePageTemplate.tsx",
+        "type": "server",
+        "description": "Main landing page template",
+        "sections": [
+          "Header",
+          "HeroSection",
+          "EducationPreview",
+          "BuilderPreview",
+          "GalleryPreview",
+          "LeaderboardPreview",
+          "Footer"
+        ],
+        "layout": {
+          "type": "single-column",
+          "max_width": "1440px",
+          "padding": "responsive"
+        }
+      },
+      {
+        "name": "BuilderPageTemplate",
+        "path": "components/templates/BuilderPageTemplate.tsx",
+        "type": "client",
+        "description": "Ramen builder page template",
+        "sections": [
+          "Header",
+          "RamenBuilder",
+          "Footer"
+        ],
+        "layout": {
+          "type": "three-panel",
+          "mobile": "tabbed"
+        }
+      },
+      {
+        "name": "GalleryPageTemplate",
+        "path": "components/templates/GalleryPageTemplate.tsx",
+        "type": "server",
+        "description": "Gallery page template",
+        "sections": [
+          "Header",
+          "GalleryGrid",
+          "Footer"
+        ],
+        "layout": {
+          "type": "masonry",
+          "infinite_scroll": true
+        }
+      }
+    ],
+    "pages": [
+      {
+        "name": "HomePage",
+        "path": "app/page.tsx",
+        "template": "HomePageTemplate",
+        "metadata": {
+          "title": "Ramen Builder Game - Craft Your Ultimate Bowl",
+          "description": "Build your ultimate ramen bowl! Learn authentic Japanese ramen culture, create wild combinations, and compete with fellow noodle enthusiasts."
+        },
+        "data_requirements": [
+          "content.json",
+          "featured_bowls",
+          "top_creators"
+        ]
+      },
+      {
+        "name": "BuilderPage",
+        "path": "app/builder/page.tsx",
+        "template": "BuilderPageTemplate",
+        "metadata": {
+          "title": "Build Your Ramen - Ramen Builder Game",
+          "description": "Interactive ramen builder - Choose from traditional broths to experimental bases, classic toppings to bizarre additions."
+        },
+        "data_requirements": [
+          "ingredients",
+          "user_level"
+        ]
+      },
+      {
+        "name": "GalleryPage",
+        "path": "app/gallery/page.tsx",
+        "template": "GalleryPageTemplate",
+        "metadata": {
+          "title": "Ramen Gallery - Community Creations",
+          "description": "Browse community ramen creations - Vote for your favorites, get inspired, and see what happens when creativity meets noodles."
+        },
+        "data_requirements": [
+          "bowls",
+          "filters"
+        ]
+      },
+      {
+        "name": "LeaderboardPage",
+        "path": "app/leaderboard/page.tsx",
+        "template": "LeaderboardPageTemplate",
+        "metadata": {
+          "title": "Leaderboard - Top Ramen Creators",
+          "description": "See the top ramen creators and most popular bowls. Climb the ranks to become a Ramen Legend!"
+        },
+        "data_requirements": [
+          "leaderboard_data"
+        ]
+      },
+      {
+        "name": "EducationPage",
+        "path": "app/learn/page.tsx",
+        "template": "EducationPageTemplate",
+        "metadata": {
+          "title": "Learn About Ramen - History, Culture & Techniques",
+          "description": "Learn everything about ramen - History, regional styles, techniques, and terminology. Become a true ramen scholar."
+        },
+        "data_requirements": [
+          "educational_content"
+        ]
+      },
+      {
+        "name": "BowlPage",
+        "path": "app/bowl/[id]/page.tsx",
+        "template": "BowlDetailTemplate",
+        "metadata": {
+          "title": "dynamic from bowl name",
+          "description": "dynamic from bowl description"
+        },
+        "data_requirements": [
+          "bowl_details",
+          "creator_info",
+          "similar_bowls"
+        ]
+      }
+    ]
+  },
+  "state_management": {
+    "strategy": "zustand",
+    "global_state": [
+      "user",
+      "achievements",
+      "notifications"
+    ],
+    "stores": {
+      "builderStore": {
+        "purpose": "Manages ramen building state",
+        "state": {
+          "currentBowl": "RamenBowl",
+          "selectedIngredients": "Ingredient[]",
+          "activeCategory": "string",
+          "isBuilding": "boolean"
+        },
+        "actions": [
+          "addIngredient",
+          "removeIngredient",
+          "clearBowl",
+          "setCategory",
+          "saveBowl",
+          "loadBowl"
+        ]
+      },
+      "userStore": {
+        "purpose": "Manages user profile and progress",
+        "state": {
+          "user": "User | null",
+          "level": "number",
+          "xp": "number",
+          "achievements": "Achievement[]",
+          "unlockedIngredients": "string[]"
+        },
+        "actions": [
+          "updateProfile",
+          "addXP",
+          "unlockAchievement",
+          "unlockIngredient"
+        ]
+      },
+      "galleryStore": {
+        "purpose": "Manages gallery and voting state",
+        "state": {
+          "bowls": "RamenBowl[]",
+          "filters": "FilterOptions",
+          "sortBy": "SortOption",
+          "userVotes": "Map<string, 'up' | 'down'>",
+          "isLoading": "boolean",
+          "hasMore": "boolean"
+        },
+        "actions": [
+          "loadBowls",
+          "loadMore",
+          "vote",
+          "setFilter",
+          "setSort",
+          "searchBowls"
+        ]
+      },
+      "notificationStore": {
+        "purpose": "Manages in-app notifications",
+        "state": {
+          "notifications": "Notification[]",
+          "activeAchievement": "Achievement | null"
+        },
+        "actions": [
+          "addNotification",
+          "removeNotification",
+          "showAchievement",
+          "hideAchievement"
+        ]
+      }
+    },
+    "form_state": [
+      "bowl_creation",
+      "user_profile",
+      "search_filters"
+    ],
+    "ui_state": [
+      "mobile_menu",
+      "share_modal",
+      "tutorial_overlay",
+      "ingredient_tooltips"
+    ]
+  },
+  "data_flow": {
+    "static_data": {
+      "source": "artifacts",
+      "files": ["content.json", "design_specs.json"],
+      "ingredients": "JSON file with all ingredients data"
+    },
+    "dynamic_data": {
+      "bowls": "API calls to backend for bowl data",
+      "voting": "Real-time vote updates",
+      "leaderboard": "Periodic updates from server",
+      "user_progress": "Local storage + server sync"
+    },
+    "optimistic_updates": {
+      "voting": "Update UI immediately, sync with server",
+      "bowl_saving": "Show success, handle errors gracefully"
+    }
+  },
+  "interactions": {
+    "user_actions": [
+      {
+        "action": "build_ramen",
+        "component": "RamenBuilder",
+        "handler": "handleIngredientSelect",
+        "validation": true
+      },
+      {
+        "action": "save_bowl",
+        "component": "BuilderControls",
+        "handler": "handleSaveBowl",
+        "validation": true
+      },
+      {
+        "action": "vote_bowl",
+        "component": "VoteButtons",
+        "handler": "handleVote",
+        "optimistic": true
+      },
+      {
+        "action": "share_bowl",
+        "component": "BowlCard",
+        "handler": "handleShare",
+        "modal": true
+      }
+    ],
+    "navigation": {
+      "type": "router",
+      "menu_items": ["Builder", "Gallery", "Leaderboard", "Learn"],
+      "mobile_menu": "slide-in drawer"
+    },
+    "animations": {
+      "ingredient_drop": "bounce animation",
+      "vote_feedback": "pulse and color change",
+      "achievement_unlock": "slide-in notification",
+      "page_transitions": "fade with slide"
+    }
+  },
+  "accessibility_requirements": {
+    "aria_landmarks": true,
+    "keyboard_navigation": true,
+    "screen_reader_support": true,
+    "focus_management": true,
+    "color_contrast": "AAA",
+    "touch_targets": "44x44px minimum",
+    "reduced_motion": "respect user preference"
+  },
+  "performance_considerations": {
+    "lazy_loading": [
+      "gallery images",
+      "education content",
+      "below-fold sections"
+    ],
+    "code_splitting": true,
+    "image_optimization": "next/image with blur placeholders",
+    "font_optimization": "next/font for custom fonts",
+    "infinite_scroll": "virtual scrolling for gallery",
+    "caching": {
+      "static_content": "CDN caching",
+      "api_responses": "SWR for data fetching",
+      "user_data": "local storage"
+    },
+    "bundle_optimization": {
+      "tree_shaking": true,
+      "dynamic_imports": "for heavy components",
+      "minimize_third_party": "use native APIs where possible"
+    }
+  },
+  "hooks": {
+    "useRamenBuilder": {
+      "purpose": "Hook for ramen building logic",
+      "returns": "builder state and actions"
+    },
+    "useIngredients": {
+      "purpose": "Hook for ingredient management",
+      "returns": "ingredients data and unlock status"
+    },
+    "useVoting": {
+      "purpose": "Hook for voting functionality",
+      "returns": "vote state and handlers"
+    },
+    "useAchievements": {
+      "purpose": "Hook for achievement tracking",
+      "returns": "achievements and unlock handlers"
+    },
+    "useInfiniteScroll": {
+      "purpose": "Hook for infinite scroll implementation",
+      "returns": "ref and loading state"
+    },
+    "useLocalStorage": {
+      "purpose": "Hook for persistent local storage",
+      "returns": "value and setter with sync"
+    }
+  },
+  "utils": {
+    "cn": {
+      "purpose": "Class name utility for Tailwind merge"
+    },
+    "calculatePoints": {
+      "purpose": "Calculate points for bowl creations"
+    },
+    "validateBowl": {
+      "purpose": "Validate bowl has required ingredients"
+    },
+    "generateShareUrl": {
+      "purpose": "Generate unique shareable URL for bowl"
+    },
+    "formatIngredientName": {
+      "purpose": "Format ingredient names for display"
+    },
+    "debounce": {
+      "purpose": "Debounce function for search input"
+    }
+  },
+  "implementation_notes": {
+    "component_count": {
+      "atoms": 6,
+      "molecules": 6,
+      "organisms": 11,
+      "templates": 5,
+      "pages": 6
+    },
+    "estimated_complexity": "high",
+    "special_requirements": [
+      "Real-time bowl visualization",
+      "Smooth animations for game feel",
+      "Efficient state management for complex interactions",
+      "Progressive enhancement for accessibility",
+      "Mobile-first responsive design",
+      "Optimistic UI updates for better UX"
+    ],
+    "dependencies": [
+      "framer-motion for animations",
+      "zustand for state management",
+      "lucide-react for icons",
+      "clsx and tailwind-merge for styling",
+      "swr for data fetching (if needed)"
+    ],
+    "architecture_decisions": [
+      "Server components for static content to improve initial load",
+      "Client components for interactive builder and voting",
+      "Zustand stores for complex state management",
+      "Optimistic updates for voting to improve perceived performance",
+      "Virtual scrolling for gallery to handle large datasets",
+      "Progressive disclosure for educational content"
+    ]
+  }
+}

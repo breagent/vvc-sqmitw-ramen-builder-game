@@ -1,0 +1,674 @@
+{
+  "designSystem": {
+    "colors": {
+      "primary": "#E63946",
+      "secondary": "#F4A261",
+      "accent": "#2A9D8F",
+      "semantic": {
+        "success": "#43AA8B",
+        "warning": "#F9C74F",
+        "error": "#E63946",
+        "info": "#277DA1"
+      },
+      "surfaces": {
+        "background": "#FAF9F7",
+        "backgroundAlt": "#FFF8F3",
+        "surface": "#FFFFFF",
+        "surfaceHover": "#FFF5ED",
+        "overlay": "rgba(45, 42, 39, 0.85)"
+      },
+      "text": {
+        "primary": "#2D2A27",
+        "secondary": "#5C5552",
+        "tertiary": "#8B8380",
+        "inverse": "#FFFFFF",
+        "accent": "#E63946"
+      },
+      "gameplay": {
+        "broth": {
+          "tonkotsu": "#F5E6D3",
+          "shoyu": "#8B4513",
+          "miso": "#D2691E",
+          "shio": "#F0E5D8",
+          "matcha": "#7CB342",
+          "coffee": "#3E2723",
+          "dessert": "#FFB6C1"
+        },
+        "ratings": {
+          "gold": "#FFD700",
+          "silver": "#C0C0C0",
+          "bronze": "#CD7F32"
+        }
+      }
+    },
+    "typography": {
+      "fontFamilies": {
+        "heading": "'Bebas Neue', 'Oswald', sans-serif",
+        "body": "'Inter', 'Noto Sans', sans-serif",
+        "japanese": "'Noto Sans JP', 'Hiragino Sans', sans-serif",
+        "playful": "'Fredoka', 'Rubik', sans-serif"
+      },
+      "scale": {
+        "xs": "0.75rem",
+        "sm": "0.875rem",
+        "base": "1rem",
+        "lg": "1.125rem",
+        "xl": "1.25rem",
+        "2xl": "1.5rem",
+        "3xl": "1.875rem",
+        "4xl": "2.25rem",
+        "5xl": "3rem",
+        "6xl": "3.75rem"
+      },
+      "hierarchy": {
+        "h1": {
+          "size": "3.75rem",
+          "weight": "700",
+          "lineHeight": "1.1",
+          "letterSpacing": "-0.02em",
+          "family": "heading"
+        },
+        "h2": {
+          "size": "3rem",
+          "weight": "600",
+          "lineHeight": "1.2",
+          "letterSpacing": "-0.01em",
+          "family": "heading"
+        },
+        "h3": {
+          "size": "2.25rem",
+          "weight": "600",
+          "lineHeight": "1.3",
+          "family": "heading"
+        },
+        "h4": {
+          "size": "1.875rem",
+          "weight": "500",
+          "lineHeight": "1.4",
+          "family": "playful"
+        },
+        "body": {
+          "size": "1rem",
+          "weight": "400",
+          "lineHeight": "1.6",
+          "family": "body"
+        },
+        "caption": {
+          "size": "0.875rem",
+          "weight": "400",
+          "lineHeight": "1.5",
+          "family": "body"
+        },
+        "button": {
+          "size": "1rem",
+          "weight": "600",
+          "lineHeight": "1",
+          "letterSpacing": "0.02em",
+          "family": "playful"
+        }
+      }
+    },
+    "spacing": {
+      "scale": [
+        "0.25rem",
+        "0.5rem",
+        "0.75rem",
+        "1rem",
+        "1.5rem",
+        "2rem",
+        "3rem",
+        "4rem",
+        "6rem",
+        "8rem"
+      ],
+      "grid": {
+        "columns": 12,
+        "gutter": "1.5rem",
+        "margin": {
+          "mobile": "1rem",
+          "tablet": "2rem",
+          "desktop": "3rem"
+        }
+      },
+      "containers": {
+        "maxWidth": "1440px",
+        "content": "1200px",
+        "narrow": "800px"
+      }
+    },
+    "breakpoints": {
+      "mobile": "640px",
+      "tablet": "768px",
+      "desktop": "1024px",
+      "wide": "1280px",
+      "ultrawide": "1536px"
+    },
+    "borderRadius": {
+      "none": "0",
+      "sm": "0.25rem",
+      "md": "0.5rem",
+      "lg": "1rem",
+      "xl": "1.5rem",
+      "full": "9999px",
+      "organic": "67% 33% 70% 30% / 30% 68% 32% 70%"
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": {
+        "background": "#E63946",
+        "color": "#FFFFFF",
+        "padding": "0.75rem 2rem",
+        "borderRadius": "9999px",
+        "fontSize": "1rem",
+        "fontWeight": "600",
+        "hover": {
+          "background": "#D62828",
+          "transform": "translateY(-2px)",
+          "boxShadow": "0 8px 20px rgba(230, 57, 70, 0.3)"
+        },
+        "active": {
+          "transform": "translateY(0)",
+          "boxShadow": "0 2px 8px rgba(230, 57, 70, 0.2)"
+        }
+      },
+      "secondary": {
+        "background": "transparent",
+        "color": "#E63946",
+        "border": "2px solid #E63946",
+        "padding": "0.75rem 2rem",
+        "borderRadius": "9999px",
+        "hover": {
+          "background": "#FFF5F5",
+          "borderColor": "#D62828"
+        }
+      },
+      "ghost": {
+        "background": "transparent",
+        "color": "#5C5552",
+        "padding": "0.5rem 1rem",
+        "hover": {
+          "background": "rgba(45, 42, 39, 0.05)",
+          "color": "#2D2A27"
+        }
+      },
+      "gameAction": {
+        "background": "linear-gradient(135deg, #F4A261 0%, #E76F51 100%)",
+        "color": "#FFFFFF",
+        "padding": "1rem 2.5rem",
+        "borderRadius": "2rem",
+        "fontSize": "1.125rem",
+        "fontWeight": "700",
+        "boxShadow": "0 4px 15px rgba(244, 162, 97, 0.4)",
+        "hover": {
+          "transform": "scale(1.05) rotate(-1deg)",
+          "boxShadow": "0 6px 25px rgba(244, 162, 97, 0.5)"
+        }
+      }
+    },
+    "forms": {
+      "input": {
+        "background": "#FFFFFF",
+        "border": "2px solid #E5E5E5",
+        "borderRadius": "0.5rem",
+        "padding": "0.75rem 1rem",
+        "fontSize": "1rem",
+        "focus": {
+          "borderColor": "#F4A261",
+          "outline": "none",
+          "boxShadow": "0 0 0 3px rgba(244, 162, 97, 0.2)"
+        }
+      },
+      "select": {
+        "background": "#FFFFFF",
+        "border": "2px solid #E5E5E5",
+        "borderRadius": "0.5rem",
+        "padding": "0.75rem 1rem"
+      },
+      "textarea": {
+        "background": "#FFFFFF",
+        "border": "2px solid #E5E5E5",
+        "borderRadius": "0.5rem",
+        "padding": "0.75rem 1rem",
+        "minHeight": "120px"
+      }
+    },
+    "cards": {
+      "default": {
+        "background": "#FFFFFF",
+        "borderRadius": "1rem",
+        "padding": "1.5rem",
+        "boxShadow": "0 4px 6px rgba(0, 0, 0, 0.05)",
+        "hover": {
+          "boxShadow": "0 10px 25px rgba(0, 0, 0, 0.1)",
+          "transform": "translateY(-4px)"
+        }
+      },
+      "ramenBowl": {
+        "background": "#FFFFFF",
+        "borderRadius": "50%",
+        "padding": "2rem",
+        "border": "4px solid #F4A261",
+        "boxShadow": "0 8px 20px rgba(244, 162, 97, 0.2)",
+        "aspectRatio": "1/1"
+      },
+      "gallery": {
+        "background": "#FFFFFF",
+        "borderRadius": "1.5rem",
+        "overflow": "hidden",
+        "boxShadow": "0 6px 15px rgba(0, 0, 0, 0.08)",
+        "hover": {
+          "boxShadow": "0 12px 30px rgba(0, 0, 0, 0.15)",
+          "transform": "scale(1.02)"
+        }
+      },
+      "leaderboard": {
+        "background": "linear-gradient(135deg, #FFF8F3 0%, #FFFFFF 100%)",
+        "borderRadius": "1rem",
+        "padding": "1.5rem",
+        "border": "2px solid #F4A261"
+      }
+    },
+    "navigation": {
+      "header": {
+        "background": "rgba(255, 255, 255, 0.95)",
+        "backdropFilter": "blur(10px)",
+        "borderBottom": "1px solid rgba(0, 0, 0, 0.05)",
+        "height": "80px",
+        "padding": "0 2rem"
+      },
+      "menuItem": {
+        "color": "#5C5552",
+        "padding": "0.5rem 1rem",
+        "fontSize": "1rem",
+        "fontWeight": "500",
+        "hover": {
+          "color": "#E63946",
+          "background": "rgba(230, 57, 70, 0.05)",
+          "borderRadius": "0.5rem"
+        },
+        "active": {
+          "color": "#E63946",
+          "fontWeight": "600"
+        }
+      },
+      "mobileMenu": {
+        "background": "#FFFFFF",
+        "position": "fixed",
+        "top": "80px",
+        "width": "100%",
+        "boxShadow": "0 4px 20px rgba(0, 0, 0, 0.1)"
+      }
+    },
+    "modals": {
+      "overlay": {
+        "background": "rgba(0, 0, 0, 0.6)",
+        "backdropFilter": "blur(4px)"
+      },
+      "content": {
+        "background": "#FFFFFF",
+        "borderRadius": "1.5rem",
+        "padding": "2rem",
+        "maxWidth": "600px",
+        "boxShadow": "0 20px 50px rgba(0, 0, 0, 0.3)"
+      },
+      "shareModal": {
+        "background": "#FFFFFF",
+        "borderRadius": "2rem",
+        "padding": "2.5rem",
+        "border": "3px solid #F4A261"
+      }
+    },
+    "badges": {
+      "achievement": {
+        "background": "linear-gradient(135deg, #FFD700 0%, #FFA500 100%)",
+        "color": "#FFFFFF",
+        "padding": "0.5rem 1rem",
+        "borderRadius": "9999px",
+        "fontSize": "0.875rem",
+        "fontWeight": "700",
+        "boxShadow": "0 4px 10px rgba(255, 215, 0, 0.4)"
+      },
+      "rank": {
+        "background": "#2A9D8F",
+        "color": "#FFFFFF",
+        "padding": "0.25rem 0.75rem",
+        "borderRadius": "0.5rem",
+        "fontSize": "0.75rem",
+        "fontWeight": "600"
+      }
+    },
+    "ingredientTiles": {
+      "default": {
+        "background": "#FFFFFF",
+        "border": "2px solid #E5E5E5",
+        "borderRadius": "1rem",
+        "padding": "1rem",
+        "cursor": "pointer",
+        "transition": "all 0.2s ease",
+        "hover": {
+          "borderColor": "#F4A261",
+          "transform": "scale(1.05)",
+          "boxShadow": "0 4px 12px rgba(244, 162, 97, 0.2)"
+        },
+        "selected": {
+          "borderColor": "#E63946",
+          "background": "#FFF5F5",
+          "boxShadow": "0 0 0 3px rgba(230, 57, 70, 0.2)"
+        }
+      }
+    }
+  },
+  "layouts": {
+    "header": {
+      "structure": "flex",
+      "alignment": "space-between center",
+      "height": "80px",
+      "sticky": true,
+      "zIndex": 1000,
+      "sections": {
+        "logo": {
+          "width": "200px",
+          "display": "flex",
+          "alignItems": "center"
+        },
+        "nav": {
+          "display": "flex",
+          "gap": "2rem",
+          "hideOnMobile": true
+        },
+        "actions": {
+          "display": "flex",
+          "gap": "1rem",
+          "alignItems": "center"
+        }
+      }
+    },
+    "hero": {
+      "minHeight": "90vh",
+      "layout": "asymmetric split",
+      "background": "organic gradient",
+      "leftSection": {
+        "width": "55%",
+        "padding": "4rem",
+        "content": "text and CTA"
+      },
+      "rightSection": {
+        "width": "45%",
+        "display": "interactive ramen bowl preview",
+        "animation": "floating elements"
+      },
+      "mobileLayout": "stacked"
+    },
+    "sections": {
+      "education": {
+        "layout": "bento grid",
+        "gridTemplate": "asymmetric 3-column",
+        "gap": "2rem",
+        "cards": "varying sizes with organic shapes"
+      },
+      "builder": {
+        "layout": "three-panel",
+        "leftPanel": "ingredient categories",
+        "centerPanel": "bowl visualization",
+        "rightPanel": "selected ingredients and actions",
+        "mobileLayout": "tabbed interface"
+      },
+      "gallery": {
+        "layout": "masonry grid",
+        "columns": {
+          "mobile": 1,
+          "tablet": 2,
+          "desktop": 3,
+          "wide": 4
+        },
+        "gap": "1.5rem",
+        "infiniteScroll": true
+      },
+      "leaderboard": {
+        "layout": "split view",
+        "leftSide": "top creators list",
+        "rightSide": "featured creation spotlight"
+      }
+    },
+    "footer": {
+      "background": "#2D2A27",
+      "color": "#FFFFFF",
+      "padding": "4rem 2rem 2rem",
+      "layout": "multi-column",
+      "sections": {
+        "about": "33%",
+        "links": "33%",
+        "social": "33%"
+      }
+    }
+  },
+  "interactions": {
+    "animations": {
+      "pageTransition": {
+        "type": "fade-slide",
+        "duration": "0.3s",
+        "easing": "cubic-bezier(0.4, 0, 0.2, 1)"
+      },
+      "elementEntrance": {
+        "type": "fade-up",
+        "duration": "0.5s",
+        "delay": "stagger 0.1s",
+        "easing": "ease-out"
+      },
+      "hover": {
+        "scale": "1.05",
+        "duration": "0.2s",
+        "easing": "ease-in-out"
+      },
+      "bowlBuilder": {
+        "ingredientDrop": {
+          "type": "bounce",
+          "duration": "0.4s"
+        },
+        "stirAnimation": {
+          "type": "rotate",
+          "duration": "1s",
+          "iterations": 2
+        },
+        "steam": {
+          "type": "float-up fade",
+          "duration": "3s",
+          "loop": true
+        }
+      },
+      "voting": {
+        "upvote": {
+          "type": "pulse scale",
+          "duration": "0.3s",
+          "color": "flash green"
+        },
+        "downvote": {
+          "type": "shake",
+          "duration": "0.3s"
+        }
+      }
+    },
+    "transitions": {
+      "default": "all 0.2s ease",
+      "hover": "all 0.2s ease-in-out",
+      "pageLoad": "opacity 0.5s ease",
+      "accordion": "height 0.3s ease",
+      "tab": "transform 0.3s cubic-bezier(0.4, 0, 0.2, 1)"
+    },
+    "microInteractions": {
+      "buttonClick": {
+        "feedback": "ripple effect",
+        "haptic": "light",
+        "sound": "subtle click"
+      },
+      "ingredientSelect": {
+        "visual": "glow border",
+        "animation": "slight rotation",
+        "feedback": "check mark appear"
+      },
+      "formValidation": {
+        "success": "green check fade-in",
+        "error": "red shake with message"
+      },
+      "scrollProgress": {
+        "type": "horizontal bar",
+        "position": "top",
+        "color": "#F4A261"
+      },
+      "tooltips": {
+        "trigger": "hover",
+        "delay": "500ms",
+        "animation": "fade-in scale"
+      },
+      "dragAndDrop": {
+        "cursor": "grab/grabbing",
+        "ghost": "semi-transparent",
+        "dropZone": "highlight on hover"
+      }
+    },
+    "gamification": {
+      "pointsAnimation": {
+        "type": "counter increment",
+        "duration": "1s",
+        "effect": "particle burst"
+      },
+      "achievementUnlock": {
+        "type": "slide-in bounce",
+        "position": "top-right",
+        "duration": "0.5s",
+        "persist": "5s"
+      },
+      "leaderboardUpdate": {
+        "type": "glow pulse",
+        "highlight": "new position"
+      }
+    }
+  },
+  "accessibility": {
+    "colorContrast": {
+      "primaryOnWhite": "4.5:1",
+      "textOnBackground": "7:1",
+      "minimumContrast": "4.5:1",
+      "enhancedContrast": "7:1"
+    },
+    "focusManagement": {
+      "outlineStyle": "2px solid #F4A261",
+      "outlineOffset": "2px",
+      "skipLinks": true,
+      "tabOrder": "logical flow",
+      "focusTrapping": "modals and overlays"
+    },
+    "touchTargets": {
+      "minimumSize": "44x44px",
+      "spacing": "8px minimum",
+      "mobileButtons": "48x48px"
+    },
+    "screenReaders": {
+      "altText": "all images",
+      "ariaLabels": "interactive elements",
+      "semanticHTML": true,
+      "headingHierarchy": "proper nesting"
+    },
+    "reducedMotion": {
+      "respectPreference": true,
+      "fallbackAnimations": "simple fade",
+      "disableAutoPlay": true
+    }
+  },
+  "responsive": {
+    "mobile": {
+      "navigation": "hamburger menu",
+      "layout": "single column",
+      "fontSize": "base scale",
+      "touchOptimized": true,
+      "builder": "tabbed interface"
+    },
+    "tablet": {
+      "navigation": "condensed horizontal",
+      "layout": "two column where appropriate",
+      "fontSize": "base scale",
+      "builder": "side-by-side panels"
+    },
+    "desktop": {
+      "navigation": "full horizontal",
+      "layout": "multi-column grids",
+      "fontSize": "base scale",
+      "builder": "three-panel layout"
+    },
+    "wide": {
+      "containerMax": "1440px",
+      "extraSpacing": true,
+      "largerFonts": "1.1x scale"
+    }
+  },
+  "organicShapes": {
+    "backgrounds": {
+      "blob1": "M37.5,0C62.5,0,75,12.5,75,37.5S62.5,75,37.5,75,0,62.5,0,37.5,12.5,0,37.5,0Z",
+      "blob2": "M60,0C80,0,100,20,100,40c0,10-5,25-15,35S60,100,40,100,0,80,0,60,10,15,25,5,40,0,60,0Z",
+      "wave": "M0,50 Q25,30 50,50 T100,50 L100,100 L0,100 Z"
+    },
+    "decorative": {
+      "floatingNoodle": "curved path animation",
+      "steamClouds": "organic floating shapes",
+      "splatters": "paint-like accent shapes"
+    },
+    "maskShapes": {
+      "imageFrames": "organic borders",
+      "sectionDividers": "wavy lines",
+      "cardOutlines": "asymmetric rounded"
+    }
+  },
+  "designDecisions": [
+    {
+      "decision": "Use warm, appetizing color palette inspired by ramen ingredients",
+      "reasoning": "Red (#E63946) represents the passion and heat of ramen, orange (#F4A261) evokes warmth and broth, teal (#2A9D8F) adds freshness like garnishes",
+      "impact": "Creates an inviting, food-centric atmosphere that's both playful and appetizing"
+    },
+    {
+      "decision": "Implement bento-box inspired modular layouts",
+      "reasoning": "Aligns with Japanese design principles while providing organized, scannable content structure perfect for educational sections",
+      "impact": "Enhances usability and creates cultural authenticity"
+    },
+    {
+      "decision": "Use organic, asymmetric shapes throughout",
+      "reasoning": "Breaks away from generic template feel, adds playfulness appropriate for a game, mimics the organic nature of food",
+      "impact": "Creates unique visual identity that stands out from standard food websites"
+    },
+    {
+      "decision": "Combine serious typography (Bebas Neue) with playful fonts (Fredoka)",
+      "reasoning": "Balances educational authority with game-like fun, appeals to diverse audience",
+      "impact": "Communicates both credibility and approachability"
+    },
+    {
+      "decision": "Three-panel builder interface for desktop",
+      "reasoning": "Allows simultaneous viewing of ingredients, bowl visualization, and selections - critical for the building experience",
+      "impact": "Reduces cognitive load and enhances the creative process"
+    },
+    {
+      "decision": "Implement rich micro-interactions and animations",
+      "reasoning": "Gamification requires responsive feedback to user actions, makes the experience engaging and rewarding",
+      "impact": "Increases user engagement and time on site"
+    },
+    {
+      "decision": "Use floating/drifting animations for decorative elements",
+      "reasoning": "Mimics steam from hot ramen, adds life to the interface without being distracting",
+      "impact": "Creates atmospheric depth and visual interest"
+    },
+    {
+      "decision": "Masonry grid for gallery with infinite scroll",
+      "reasoning": "Accommodates varying content sizes, encourages exploration, reduces page load times",
+      "impact": "Improves content discovery and user-generated content showcase"
+    },
+    {
+      "decision": "Gradient backgrounds for action buttons and special elements",
+      "reasoning": "Modern 2025 trend that adds depth and energy, perfect for CTAs and game actions",
+      "impact": "Draws attention to key interactive elements"
+    },
+    {
+      "decision": "Include dedicated color system for different broth types",
+      "reasoning": "Visual differentiation helps users quickly identify ingredients in the builder",
+      "impact": "Improves usability and speeds up the building process"
+    }
+  ]
+}

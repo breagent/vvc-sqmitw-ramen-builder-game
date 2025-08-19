@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "repository": {
+    "name": "vvc-sqmitw-ramen-builder-game",
+    "url": "https://github.com/breagent/vvc-sqmitw-ramen-builder-game",
+    "visibility": "public",
+    "anonymousUserId": "sqmitw"
+  },
+  "localPath": "/home/neel/claude-code-voice-vibe-coding/projects/.temp/14709396771/20250819_015357",
+  "branch": "main",
+  "initialCommit": "472e16b29ede1f719fa453c06f90b5d4dd2b56f5",
+  "voiceContextUpdated": true
+}

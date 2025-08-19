@@ -1,0 +1,35 @@
+
+> ramen-builder-game@0.1.0 dev
+> next dev
+
+   ▲ Next.js 15.4.7
+   - Local:        http://localhost:3000
+   - Network:      http://192.168.8.49:3000
+
+ ✓ Starting...
+ ✓ Ready in 1806ms
+ ○ Compiling / ...
+ ✓ Compiled / in 4.1s (4714 modules)
+ ⚠ metadataBase property in metadata export is not set for resolving social open graph or twitter images, using "http://localhost:3000". See https://nextjs.org/docs/app/api-reference/functions/generate-metadata#metadatabase
+ GET / 200 in 5075ms
+ GET / 200 in 99ms
+ ○ Compiling /builder ...
+ ✓ Compiled /builder in 2.6s (4753 modules)
+ ⚠ metadataBase property in metadata export is not set for resolving social open graph or twitter images, using "http://localhost:3000". See https://nextjs.org/docs/app/api-reference/functions/generate-metadata#metadatabase
+ GET /builder 200 in 3362ms
+ ○ Compiling /gallery ...
+ ✓ Compiled /gallery in 1568ms (4840 modules)
+ ⚠ metadataBase property in metadata export is not set for resolving social open graph or twitter images, using "http://localhost:3000". See https://nextjs.org/docs/app/api-reference/functions/generate-metadata#metadatabase
+ GET /gallery 200 in 2106ms
+ ○ Compiling /leaderboard ...
+ ✓ Compiled /leaderboard in 971ms (4853 modules)
+ ⚠ metadataBase property in metadata export is not set for resolving social open graph or twitter images, using "http://localhost:3000". See https://nextjs.org/docs/app/api-reference/functions/generate-metadata#metadatabase
+ GET /leaderboard 200 in 1642ms
+ ✓ Compiled in 730ms (2347 modules)
+ ○ Compiling /profile ...
+ ✓ Compiled /profile in 1610ms (4776 modules)
+ GET /profile 200 in 2335ms
+ ○ Compiling /api/bowls ...
+ ✓ Compiled /api/bowls in 676ms (4793 modules)
+ GET /api/bowls 200 in 788ms
+[?25h
